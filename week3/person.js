@@ -1,4 +1,4 @@
-class Person { 
+class person { 
 constructor(name, age, email) { 
 this.name = name; 
 this.age = age; 
@@ -13,4 +13,5 @@ Email: this.email}
  
 } 
 } 
-module.exports = Person;
+ 
+module.exports = person;
